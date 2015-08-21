@@ -32,3 +32,6 @@ notice that the entry in the answer box has a "\" at its end.
  you can also click "view problem" to view the problem if you so desire.
 
 **2.** click "OK" to exit.
+
+#Troubleshooting
+**1.** **entered a problem but received no answer** this means the problem was either too complex or entered wrong.
