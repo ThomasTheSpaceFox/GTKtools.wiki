@@ -2,6 +2,7 @@
 ![GTKtools icon](https://github.com/ThomasTheSpaceFox/GTKtools/blob/master/icon48.png?raw=true)
 
 where to install? files must be in `/root/GTKtools/`
+(GTKtools.sh would be at /root/GTKtools/GTKtools.sh if done properly)
 
 
 
