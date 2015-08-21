@@ -1,3 +1,6 @@
+## GTKcalcBC
+![GTKcalcBC icon](https://github.com/ThomasTheSpaceFox/GTKtools/blob/master/GTKcalcBC/icon48.png?raw=true)
+
 bc powered calculator for simple, large number, functions.
 
 **instructions for first dialog:**
