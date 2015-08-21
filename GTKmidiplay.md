@@ -1,4 +1,6 @@
 ## GTKmidiplay
+![GTKmidiplay icon](https://github.com/ThomasTheSpaceFox/GTKtools/blob/master/GTKmidiplay/icon48.png?raw=true)
+
 plays all midi files in the chosen directory.
 
 **instructions:**
