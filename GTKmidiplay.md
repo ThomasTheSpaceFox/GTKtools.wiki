@@ -19,7 +19,7 @@ plays all midi files in the chosen directory.
 
 
 # Troubleshooting
-**1.** **DEBUG0.txt** debugging info, including the midi player is written to `/root/GTKtools/GTKmidiplay/DEBUG0.txt`
-any errors related to the midi player can be found there.
+**1.** **DEBUG0.txt** debugging info, including the midi player/synthesizer output is written to `/root/GTKtools/GTKmidiplay/DEBUG0.txt`
+any errors related to the midi player/synthesizer can be found there.
 
 **2.** if no files are found in the chosen directory with the extension .mid (i.e. wrong path, directory entered wrong, no .mid files are in the chosen directory) then no output will be found in DEBUG0.txt nor will any midi files play.
