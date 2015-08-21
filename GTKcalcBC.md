@@ -14,7 +14,7 @@ and `386)` in the lower box
 
 and it would be sent to bc as `5^(12+386)`
 
-**2. **click "OK"
+**2.** click "OK"
 
 **instructions for second dialog:**
 
