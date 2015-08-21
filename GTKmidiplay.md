@@ -1,12 +1,16 @@
 ## GTKmidiplay
 plays all midi files in the chosen directory.
 
-instructions:
-enter the path of the DIRECTORY in the form: `/this/is/an/example/` NOT /this/is/an/example (note the missing slash)
+**instructions:**
 
-change terminal emulator (if desired) (to change the default terminal emulator in GTKtools use the settings utility)
+**1:** enter the path of the DIRECTORY in the form: `/this/is/an/example/` NOT /this/is/an/example (note the missing slash)*
 
-enter midi player/synthesizer  (such as `timidity`) saved automatically when you click "OK" to run the script.
+**2:** change terminal emulator (if desired) (to change the default terminal emulator in GTKtools use the settings utility)
 
-enter any additional options to send to the chosen midi player/synthesizer 
-click "OK" to play
+**3:** enter midi player/synthesizer  (such as `timidity`) saved automatically *
+
+**4:** enter any additional options to send to the chosen midi player/synthesizer *
+
+**5:** click "OK" to play all midi files in the chosen directory
+
+*saved automatically when you click "OK"
